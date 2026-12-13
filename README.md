@@ -231,3 +231,12 @@ Once flashed, the ESP32 publishes JSON telemetry (`rssi`, `channel`, `nearby_aps
 * **Secret Isolation:** All `.env` files, Mosquitto password hashes, WatchYourLAN runtime configs, AdGuard configs, and ESP32 `secrets.h` are excluded via `.gitignore`.
 * **Authenticated MQTT:** Anonymous connections are disabled in `mosquitto.conf`.
 * **Host Firewall:** UFW restricts `8840/tcp` (WatchYourLAN) to the local subnet and `tailscale0`.
+## Importing the Grafana Dashboard
+
+A pre-configured dashboard (`dashboards/home-network-intelligence.json`) is included so you can visualize all metrics immediately after bringing up the stack.
+
+1. Open Grafana (`http://<HOST_IP>:3001`) and sign in.
+2. In the left sidebar, go to **Dashboards -> New -> Import**.
+3. Click **Upload dashboard JSON file** and select `dashboards/home-network-intelligence.json`.
+4. Select your configured **InfluxDB** data source when prompted.
+5. Click **Import** to load the **Home Network Intelligence** dashboard.
