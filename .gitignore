@@ -18,3 +18,5 @@ esp32-wifi-sensor/.pio/
 esp32-wifi-sensor/.vscode/
 
 adguard/
+
+discovery/data/
