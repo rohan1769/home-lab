@@ -1,0 +1,20 @@
+# Secrets & credentials
+**/.env
+**/mosquitto/config/passwd
+esp32-wifi-sensor/include/secrets.h
+
+# Docker runtime data & logs
+monitoring/mosquitto/data/
+monitoring/mosquitto/log/
+monitoring/influxdb/
+monitoring/grafana/
+monitoring/adguard/
+monitoring/watchyourlan/
+*.db
+*.log
+
+# PlatformIO build artifacts
+esp32-wifi-sensor/.pio/
+esp32-wifi-sensor/.vscode/
+
+adguard/

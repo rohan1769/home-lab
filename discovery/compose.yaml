@@ -1,0 +1,14 @@
+services:
+  watchyourlan:
+    image: aceberg/watchyourlan:latest
+    container_name: lab-watchyourlan
+    network_mode: host
+    restart: unless-stopped
+    volumes:
+      - ./data:/data/WatchYourLAN
+    environment:
+      TZ: "Asia/Kolkata"
+      IFACES: "eno1"
+      HOST: "0.0.0.0"
+      PORT: "8840"
+      TIMEOUT: "60"
